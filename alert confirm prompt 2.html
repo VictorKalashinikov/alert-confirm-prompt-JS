@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro programa...</title>
+    <style>
+        body {
+            background-color: rgb(105, 105, 173);
+            color: white;
+            font: normal 20pt Arial;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>Olá, Mundo!</h1>
+    <p>Já me livrei da maldição!</p>
+    <script>
+        window.alert('Minha primeira mensagem!!')
+        //O navegador mostra uma janela com a mensagem e um botão OK.
+
+        window.confirm('Está gostando de JS?')
+        //Serve para fazer uma pergunta que possui duas opções: - OK - Cancelar
+        //O interessante é que podemos guardar a resposta em uma variável!
+        let resposta = window.confirm('Está gostando de JS?')
+        /*
+        Agora a variável resposta poderá armazenar:
+        - true se clicar em OK.
+        - false se clicar em Cancelar.
+        */
+       let resposta2 = window.confirm('Está gostando de JS?')
+        window.alert(resposta)
+
+
+        window.prompt('Qual é seu nome?')
+        //Serve para fazer uma pergunta e permitir que o usuário digite uma resposta.
+        let nome = window.prompt('Qual é seu nome?')
+        let nome2 = window.prompt('Qual é seu nome?')
+        window.alert('Olá, ' + nome + '! Seja bem-vindo!')
+    </script>
+</body>
+</html>
